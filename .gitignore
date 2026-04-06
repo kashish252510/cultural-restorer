@@ -1,0 +1,16 @@
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+
+# uploads
+backend/uploads/
+
+# environment
+.env
+
+# OS
+.DS_Store
